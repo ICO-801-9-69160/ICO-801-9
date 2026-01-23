@@ -18,5 +18,5 @@ def alumnos():
 def usuarios():
     return render_template("usuarios.html")
 
-if __name__ == '_main_':
+if __name__ == '__main__':
     app.run(debug=True)
